@@ -7,6 +7,10 @@ requires-python = ">=3.12"
 dependencies = [
     "jupyterlab>=4.6.7",
     "matplotlib>=3.11.2",
+    "mitdeeplearning>=0.7.5",
     "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
     "torch>=2.15.0",
 ]
+[tool.uv]
+build-constraint-dependencies = ["setuptools<81"]
